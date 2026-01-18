@@ -1,8 +1,6 @@
 # 🤖 AI SQL Query Coach
 **with AutoGen Multi-Agent Framework**
 
-🌐 **See the Live Application**: [https://ai-sql-query-coach.vercel.app/](https://ai-sql-query-coach.vercel.app/)
-
 > **Learn SQL with an AI coach that shows every step. Describe your goal in English. The AI SQL Query Coach plans, critiques and executes SQL against a Supabase sandbox — while explaining exactly what's happening at every step.** ⚡
 
 ---
@@ -190,12 +188,6 @@ This project is licensed under the MIT License.
 
 ---
 
-## 📞 Support
-
-- 🐛 **Issues**: [GitHub Issues](https://github.com/derril-tech/ai-sql-query-coach/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/derril-tech/ai-sql-query-coach/discussions)
-
----
 
 <div align="center">
 
